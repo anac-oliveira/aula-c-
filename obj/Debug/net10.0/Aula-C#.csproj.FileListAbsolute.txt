@@ -1,0 +1,15 @@
+C:\Users\49356352828\Desktop\Aula-C#\bin\Debug\net10.0\Aula-C#.exe
+C:\Users\49356352828\Desktop\Aula-C#\bin\Debug\net10.0\Aula-C#.deps.json
+C:\Users\49356352828\Desktop\Aula-C#\bin\Debug\net10.0\Aula-C#.runtimeconfig.json
+C:\Users\49356352828\Desktop\Aula-C#\bin\Debug\net10.0\Aula-C#.dll
+C:\Users\49356352828\Desktop\Aula-C#\bin\Debug\net10.0\Aula-C#.pdb
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\Aula-C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\Aula-C#.AssemblyInfoInputs.cache
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\Aula-C#.AssemblyInfo.cs
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\Aula-C#.csproj.CoreCompileInputs.cache
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\Aula-C#.dll
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\refint\Aula-C#.dll
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\Aula-C#.pdb
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\Aula-C#.genruntimeconfig.cache
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\ref\Aula-C#.dll
+C:\Users\49356352828\Desktop\Aula-C#\obj\Debug\net10.0\Aula-C#.sourcelink.json
